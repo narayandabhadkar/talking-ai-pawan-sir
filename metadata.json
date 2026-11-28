@@ -1,0 +1,6 @@
+{
+  "name": "PAWAN AI BOSS",
+  "description": "Real-time Audio-to-Audio Personal AI Voice Assistant & Companion developed exclusively for Pawan Boss (@PawanVlogs-d9b).",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
